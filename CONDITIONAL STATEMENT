@@ -1,0 +1,63 @@
+# x = 20
+# if x > 5:
+#     print("x is greater than 5")
+
+# x = 4
+# if x > 5:
+#     print("x is greater than 5")
+# else:
+#     print("x is not greater than 5")
+
+# x = 7
+# if x > 10:
+#     print("x is greater than 10")
+# elif x > 5:
+#     print("x is greater than 5 but not greater than 10")
+# else:
+#     print("x is 5 or less")
+
+#     x = 8
+# if x > 5:
+#     if x < 10:
+#         print("x is between 5 and 10")
+
+# x = 15
+# if x > 10 and x < 20:
+#     print("x is between 10 and 20")
+
+# num=10
+# if num % 2 == 0:
+#     print("{num} is even")
+# else:
+#     print("{num}is odd")
+
+#     # Simple calculator in Python
+
+# # Take input from the user
+# num1 = float(input("Enter first number: "))
+# operator = input("Enter an operator (+, -, *, /): ")
+# num2 = float(input("Enter second number: "))
+
+# # Perform calculation based on the operator
+# if operator == '+':
+#     result = num1 + num2
+#     print(f"{num1} + {num2} = {result}")
+# elif operator == '-':
+#     result = num1 - num2
+#     print(f"{num1} - {num2} = {result}")
+# elif operator == '*':
+#     result = num1 * num2
+#     print(f"{num1} * {num2} = {result}")
+# elif operator == '/':
+#     if num2 != 0:
+#         result = num1 / num2
+#         print(f"{num1} / {num2} = {result}")
+#     else:
+#         print("Error: Cannot divide by zero.")
+# else:
+#     print("Invalid operator. Please use +, -, *, or /.")
+
+print(eval(input(
+ 2
+     "enter arithmetic exp:")))
+    
